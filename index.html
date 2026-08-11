@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="icon2.png" />
+    <link rel="stylesheet" href="style.css" />
+    <title>D-maze</title>
+  </head>
+  <body>
+    <canvas class="webgl"></canvas>
+    <nav>
+      <a href="/">D-maze</a>
+      <ul>
+        <li><button id="openInfobox">Mission</button></li>
+        <li><button id="openInfobox2">Help</button></li>
+        <li id="time"><b>5:00</b></li>
+      </ul>
+    </nav>
+    <h3 class="title">find the exit, get D's Cup</h3>
+    <p class="title1">+</p>
+
+    <div class="infoBox">
+      <div class="infoBoxHeader">
+        <h2>Your Mission</h2>
+        <button class="close" id="closeInfobox">X</button>
+      </div>
+      <p>Get to the end of the D-maze and collect the golden trophy before the timer runs out.</p>
+      <p><strong>Tips:</strong></p>
+      <ul>
+        <li>Explore the maze and find the exit.</li>
+        <li>Avoid touching the walls.</li>
+        <li>You have 5 minutes to complete the challenge.</li>
+      </ul>
+    </div>
+
+    <div class="infoBox2">
+      <div class="infoBoxHeader">
+        <h2>Navigation & Help</h2>
+        <button class="close" id="closeInfobox2">X</button>
+      </div>
+      <p>Use the mouse to look around and WASD / arrow keys to move.</p>
+      <p><strong>Hint:</strong> Some walls are actually helpful.</p>
+      <ul>
+        <li>Click and drag to control the view.</li>
+        <li>Use W-A-S-D or arrow keys to move.</li>
+      </ul>
+      <button id="restart2">restart game</button>
+    </div>
+    <div id="game-container"></div>
+    <div id="help-message" class="hidden">
+      <strong>Need help?</strong> <br> <br>
+      - Use direction keys to explore.  <br> <br>
+      - Click and drag screen to look around ↪ ↩
+    </div>
+
+
+    <div id="modelErr">
+      <strong>Model loading Error</strong> <br> <br>
+      - Refresh browser.  <br> <br>
+      - Check internet connection <br> <br>
+      <button id="reload2">reload</button>
+    </div>
+  
+  
+    <div id="controls">
+      <button id="forward">↑</button>
+      <div>
+        <button id="left">←</button>
+        <button id="right">→</button>
+      </div>
+      <button id="backward">↓</button>
+    </div>
+
+  
+    <div class="mybox" id="mybox">
+      <h2 class="title">Welcome to Dmaze</h2>
+      <h2 style="font-size: larger;">D-MAZE</h2>
+      <br />
+      <form>
+        <label for="playerName">Enter your username:</label>
+        <input type="text" id="playerName" name="playerName" required placeholder="optional"/>
+      </form>
+      <button id="start">START</button>
+    </div>
+
+    <div class="mybox" id="gameOver" style="display: none">
+      <h1 style="font-size: 3em">GAME OVER</h1>
+      <p id="gameOverMessage"></p>
+      <br />
+      <button id="restart" width="100px">RESTART</button>
+    </div>
+
+    <div class="mybox" id="win" style="display: none">
+      <h1 id="winnerMessage" style="font-size: 3em">YOU WIN!!</h1>
+      <span id="playerNameDisplay"></span><br />
+      <span id="time1"></span><br />
+      <button id="restartWin" width="100px">RESTART</button>
+      <button id="reload" width="100px">RELOAD</button>
+    </div>
+
+     <div id="loading-screen">
+    <div id="loading-content">
+      <img src="/DF4.png" style="width: 50%;">
+      <div id="loading-bar-container">
+        <div id="loading-bar"></div>
+      </div>
+      <div id="loading-percentage">0%</div>
+    </div>
+  </div>
+
+    <!-- <footer style="text-align: center;">
+    <p>Developed by Awulor Chukwudi Francis </p>
+</footer> -->
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
